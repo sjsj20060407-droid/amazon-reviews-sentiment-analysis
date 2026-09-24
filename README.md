@@ -48,3 +48,9 @@
 ![keywords](keywords_comparison.png)
 
 ## 项目结构
+
+## 2026-09 更新
+
+- 复盘 VADER 局限性：对中英混合、讽刺与正负混合评论识别不足（本次数据集为英文单一语料，影响有限）
+- 该方法已迁移至跨市场美妆评论分析项目 [BeautyPulse](https://github.com/sjsj20060407-droid/BeautyPulse)，改用「中文情感词典 + 规则」方案以适配中文语料
+- 痛点识别思路（差评高频词 → 业务建议）可复用于品牌评论监控场景
